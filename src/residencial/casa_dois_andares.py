@@ -39,15 +39,16 @@ def construir():
 
     # Corpo: térreo creme, andar de cima com volume grafite na frente à esquerda
     L.caixa((bw, bd, h1 + h2), (bx, by, piso), 'creme', chanfro=0.008)
-    L.caixa((0.42, bd + 0.03, h2 + 0.02), (bx0 + 0.21 - 0.005, by - 0.015, piso + h1), 'granito', chanfro=0.006)
+    L.caixa((0.42, bd + 0.034, h2 + 0.02), (bx0 + 0.21 - 0.005, by - 0.013, piso + h1), 'granito', chanfro=0.006)
     L.caixa((bw + 0.012, bd + 0.012, 0.03), (bx, by, piso + h1 - 0.015), 'branco')
     L.telhado4(bw, bd, 0.34, (bx, by, zt), 'terracota', beiral=0.06)
     L.caixa((bw + 0.11, bd + 0.11, 0.02), (bx, by, zt - 0.01), 'branco')                        # beiral forrado
 
     # Térreo: porta de vidro grande (de correr) e porta de entrada de madeira
-    bloco('frente', yf, bx - 0.12, piso, 0.4, 0.3, 0.012, 'metal_escuro')
-    bloco('frente', yf, bx - 0.12, piso + 0.012, 0.37, 0.275, 0.006, 'vidro', off=0.012)
-    bloco('frente', yf, bx - 0.12, piso + 0.012, 0.012, 0.275, 0.006, 'metal_escuro', off=0.018)
+    # (a porta de correr fica 1 cm à direita da porta de madeira: antes as duas se sobrepunham no mesmo plano)
+    bloco('frente', yf, bx - 0.055, piso, 0.4, 0.3, 0.012, 'metal_escuro')
+    bloco('frente', yf, bx - 0.055, piso + 0.012, 0.37, 0.275, 0.006, 'vidro', off=0.012)
+    bloco('frente', yf, bx - 0.055, piso + 0.012, 0.012, 0.275, 0.006, 'metal_escuro', off=0.018)
     bloco('frente', yf, bx0 + 0.09, piso, 0.13, 0.31, 0.012, 'madeira_escura')
     bloco('frente', yf, bx0 + 0.09, piso + 0.02, 0.1, 0.27, 0.006, 'madeira', off=0.012)
 

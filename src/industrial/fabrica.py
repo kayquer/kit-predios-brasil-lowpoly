@@ -44,7 +44,7 @@ def construir():
     hp = 0.5
 
     # Galpão de tijolinho com cimalha branca e embasamento escuro
-    L.caixa((lx, ly, hp), (gx, gy, 0), 'tijolinho', chanfro=0.012)
+    L.caixa((lx, ly, hp - 0.005), (gx, gy, 0), 'tijolinho', chanfro=0.012)   # topo fica sob a cimalha
     L.caixa((lx + 0.012, ly + 0.012, 0.06), (gx, gy, 0), 'tijolinho_escuro')
     L.caixa((lx + 0.03, ly + 0.03, 0.035), (gx, gy, hp - 0.035), 'parede')
 

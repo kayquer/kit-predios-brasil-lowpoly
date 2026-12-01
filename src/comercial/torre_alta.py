@@ -35,17 +35,18 @@ def construir():
 
     # Corpo: miolo de vidro escuro (portas das sacadas) com pilares terracota na frente e na lateral
     L.caixa((tw, td, andar * n), (tx, ty, zp), 'vidro_escuro')
-    for x in (esq + 0.04, tx, direita - 0.04):
-        L.caixa((0.08, 0.02 + s, andar * n), (x, frente - s / 2 + 0.01, zp), 'terracota')
-    for y in (ty + 0.02, fundo - 0.04):
-        L.caixa((0.02 + s, 0.08, andar * n), (direita + s / 2 - 0.01, y, zp), 'terracota')
+    # pilares saem 4 mm além das lajes e guarda-corpos e os dos cantos recuam 2 mm das faces do miolo (sem z-fighting)
+    for x in (esq + 0.042, tx, direita - 0.042):
+        L.caixa((0.08, 0.024 + s, andar * n), (x, frente - s / 2 + 0.008, zp), 'terracota')
+    for y in (ty + 0.02, fundo - 0.042):
+        L.caixa((0.024 + s, 0.08, andar * n), (direita + s / 2 - 0.008, y, zp), 'terracota')
     # parede bege no fundo da lateral esquerda e da frente (empenas cegas)
     L.caixa((0.015, td, andar * n), (esq - 0.0075, ty, zp), 'bege')
 
     # Lajes das sacadas (uma laje em L por andar) e guarda-corpos alternando grade e vidro
     for i in range(n + 1):
         z = zp + i * andar - 0.025
-        L.caixa((tw + s, td + s, 0.04), (tx + s / 2, ty - s / 2, z), 'bege')
+        L.caixa((tw + s, td + s + 0.004, 0.04), (tx + s / 2, ty - s / 2 + 0.002, z), 'bege')   # 4 mm além do fundo
         if i == n:
             break
         cor = 'grade' if i % 2 == 0 else 'vidro_sacada'

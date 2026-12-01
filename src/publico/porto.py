@@ -46,10 +46,10 @@ def construir():
     conteiner(-0.12, by + 0.065, 0.223, 'cont_laranja', nervura=True)
     # Voadeira de pescador encostada mais à esquerda
     L.prisma([(-0.88, 0.012), (-0.70, 0.012), (-0.64, 0.06), (-0.92, 0.06)], 0.09, (0, -0.42, 0), 'metal', eixo='Y')
-    L.caixa((0.16, 0.07, 0.006), (-0.78, -0.42, 0.054), 'madeira')
+    L.caixa((0.16, 0.07, 0.006), (-0.78, -0.42, 0.06), 'madeira')            # banco por cima da borda
     tx = 0.87
     L.caixa((0.30, 0.24, 0.10), (tx, by, 0.0), 'casco', chanfro=0.01)        # empurrador
-    L.caixa((0.30, 0.245, 0.02), (tx, by, 0.08), 'escuro')
+    L.caixa((0.306, 0.246, 0.02), (tx, by, 0.078), 'escuro')                 # defensa 3 mm para fora, topo sob o convés
     L.caixa((0.16, 0.18, 0.09), (tx + 0.04, by, 0.10), 'parede', chanfro=0.01)
     L.caixa((0.11, 0.15, 0.07), (tx + 0.05, by, 0.19), 'parede', chanfro=0.01)
     L.placa(0.12, 0.03, (tx + 0.05, by - 0.075, 0.24), 'vidro_escuro', 'frente', espessura=0.01)
@@ -67,7 +67,7 @@ def construir():
     L.prisma([(ay - ad / 2, zc + ah), (ay + ad / 2, zc + ah), (ay, zc + ah + ta - 0.01)], aw - 0.004,
              (ax, 0, 0), 'galpao_azul', eixo='X')
     for x in (ax - 0.20, ax + 0.20):
-        L.placa(0.24, 0.22, (x, ay - ad / 2, zc + 0.22), 'ferro_enrolar', 'frente')
+        L.placa(0.24, 0.22, (x, ay - ad / 2, zc + 0.22), 'ferro_enrolar', 'frente', espessura=0.035)  # atrás do beiral
         L.placa(0.26, 0.02, (x, ay - ad / 2 - 0.01, zc + 0.24), 'amarelo', 'frente', espessura=0.02)
     L.placa(0.16, 0.20, (ax + aw / 2, ay - 0.08, zc + 0.20), 'ferro_enrolar', 'direita')
     L.janelas('direita', ax + aw / 2, zc + 0.30, ay - ad / 2 + 0.05, ay + ad / 2 - 0.05, 1, 0.10, 0.05, 'vidro')

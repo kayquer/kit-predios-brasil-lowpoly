@@ -66,7 +66,7 @@ def construir():
     L.placa(0.1, 0.22, (ex - 0.1, ey0, 0.11), 'portao', 'frente', espessura=0.02)       # porta
     L.placa(0.16, 0.11, (ex + 0.07, ey0, 0.17), 'vidro', 'frente', espessura=0.02)      # janela
     for i in range(4):
-        L.placa(0.008, 0.11, (ex + 0.025 + i * 0.03, ey0 - 0.012, 0.17), 'grade', 'frente', espessura=0.008)
+        L.placa(0.008, 0.11, (ex + 0.025 + i * 0.03, ey0 - 0.016, 0.17), 'grade', 'frente', espessura=0.008)  # 4 mm à frente do vidro
     L.placa(0.14, 0.1, (ex1, ey, 0.17), 'vidro', 'direita', espessura=0.02)
     # ar-condicionado
     L.caixa((0.04, 0.1, 0.07), (ex1 + 0.02, ey, 0.04), 'parede')

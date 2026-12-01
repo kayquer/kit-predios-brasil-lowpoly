@@ -61,8 +61,9 @@ def construir():
 
     # Puxadinho em tijolo no fundo da laje, telha de fibrocimento de uma água
     px0, px1, py0, py1 = x0 + 0.02, -0.12, 0.18, yb - 0.02
-    L.caixa((px1 - px0, py1 - py0, 0.27), ((px0 + px1) / 2, (py0 + py1) / 2, zl), 'tijolo_baiano')
-    L.caixa((0.04, py1 - py0 + 0.006, 0.27), (px1 - 0.02, (py0 + py1) / 2, zl), 'concreto')
+    # parede e pilar param 1 cm abaixo do topo da viga e o pilar sobra 3 mm para fora da lateral (sem faces coplanares)
+    L.caixa((px1 - px0, py1 - py0, 0.26), ((px0 + px1) / 2, (py0 + py1) / 2, zl), 'tijolo_baiano')
+    L.caixa((0.043, py1 - py0 + 0.006, 0.26), (px1 - 0.0185, (py0 + py1) / 2, zl), 'concreto')
     L.caixa((px1 - px0 + 0.01, py1 - py0 + 0.006, 0.035), ((px0 + px1) / 2, (py0 + py1) / 2, zl + 0.235), 'concreto')
     L.prisma([(py0 - 0.05, 0.0), (py1 + 0.02, 0.05), (py1 + 0.02, 0.065), (py0 - 0.05, 0.015)],
              px1 - px0 + 0.08, ((px0 + px1) / 2, 0, zl + 0.27), 'fibrocimento', eixo='X')
@@ -87,7 +88,7 @@ def construir():
 
     # Escada externa de concreto no lado direito, subindo de frente para o fundo
     n, sx = 7, 0.14
-    ex = x1 + sx / 2 + 0.005
+    ex = x1 + sx / 2 + 0.021      # começa depois da borda da laje (o patamar não fica coplanar com ela)
     passo = (zl - piso) / n
     for i in range(n):
         y = -0.1 + i * 0.085
@@ -110,7 +111,7 @@ def construir():
     # Muro da frente sem pintura (reboco) com portão de chapa azul
     my = -D / 2 + 0.025
     gx0, gx1 = -0.38, 0.12
-    for (a, b) in ((-W / 2 + 0.01, gx0), (gx1, W / 2 - 0.01)):
+    for (a, b) in ((-W / 2 + 0.01, gx0 - 0.025), (gx1 + 0.025, W / 2 - 0.01)):     # o muro morre dentro do pilar
         L.caixa((b - a, 0.04, 0.2), ((a + b) / 2, my, piso), 'reboco', chanfro=0.004)
     for x in (gx0 - 0.025, gx1 + 0.025):
         L.caixa((0.05, 0.05, 0.24), (x, my, piso), 'concreto')

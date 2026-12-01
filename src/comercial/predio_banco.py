@@ -35,7 +35,7 @@ def construir():
 
     # Marquise com faixa colorida na frente e no lado
     L.caixa((bw + 0.02, 0.14, 0.04), (0, frente - 0.03, z0 + t - 0.05), 'concreto', chanfro=0.008)
-    L.placa(bw + 0.02, 0.03, (0, frente - 0.092, z0 + t - 0.02), 'faixa_banco', 'frente', espessura=0.008)
+    L.placa(bw + 0.02, 0.03, (0, frente - 0.1, z0 + t - 0.02), 'faixa_banco', 'frente', espessura=0.008)  # na frente da marquise
 
     # Corpo de granito com janelas em fita (frente e direita)
     L.caixa((bw, bd, a * n), (0, by, corpo), 'granito_rosa', chanfro=0.015)

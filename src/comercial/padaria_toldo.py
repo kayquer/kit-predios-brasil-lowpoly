@@ -54,8 +54,8 @@ def construir():
     L.cilindro(0.08, 0.02, (bx - 0.15, by + 0.22, topo + 0.17), 'fibra_azul', lados=8)
 
     # Faixa de letreiro (sem texto) acima do toldo, na frente e no lado
-    L.placa(bw, 0.06, (bx, frente, z0 + g - 0.01), 'fibra_azul', 'frente', espessura=0.012)
-    L.placa(bd, 0.06, (direita, by, z0 + g - 0.01), 'fibra_azul', 'direita', espessura=0.012)
+    L.placa(bw, 0.056, (bx, frente, z0 + g - 0.012), 'fibra_azul', 'frente', espessura=0.012)   # topo sob a laje
+    L.placa(bd, 0.056, (direita, by, z0 + g - 0.012), 'fibra_azul', 'direita', espessura=0.012)
     L.placa(bw * 0.6, 0.015, (bx, frente - 0.012, z0 + g - 0.032), 'branco', 'frente', espessura=0.006)
 
     # Térreo, frente: balcão aberto com vitrine + porta de aço de enrolar meio aberta

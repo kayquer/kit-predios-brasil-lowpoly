@@ -39,7 +39,7 @@ def construir():
 
     # Piso, fundo e laterais (tijolo baiano aparente no fundo; laterais rebocadas e pintadas)
     L.caixa((lx, ly, 0.015), (gx, gy, 0), 'concreto')
-    L.caixa((lx, 0.05, zt), (gx, y1 - 0.025, 0), 'tijolo_baiano', chanfro=0.01)
+    L.caixa((lx + 0.006, 0.053, zt), (gx, y1 - 0.0235, 0), 'tijolo_baiano', chanfro=0.01)   # 3 mm além das laterais
     for px in (x0 + 0.025, x1 - 0.025):
         L.prisma([(y0, 0), (y1, 0), (y1, zt), (y0 + 0.06, zf - 0.02), (y0, zf - 0.02)], 0.05, (px, 0, 0), 'muro',
                  eixo='X')
@@ -63,8 +63,8 @@ def construir():
     L.caixa((0.3, 0.08, 0.3), (0.08, 0.36, 0.015), 'portao')                 # prateleira
     for z in (0.1, 0.2):
         L.caixa((0.31, 0.085, 0.012), (0.08, 0.355, z), 'metal')
-    L.caixa((0.08, 0.08, 0.1), (0.0, 0.36, 0.215), 'amarelo')                  # latas de tinta
-    L.caixa((0.08, 0.08, 0.1), (0.14, 0.36, 0.215), 'fibra_azul')
+    L.caixa((0.08, 0.088, 0.096), (0.0, 0.356, 0.215), 'amarelo')              # latas de tinta (4 mm à frente da prateleira)
+    L.caixa((0.08, 0.088, 0.096), (0.14, 0.356, 0.215), 'fibra_azul')
     L.caixa((0.28, 0.06, 0.06), (-0.17, 0.2, 0.015), 'pvc')                   # canos de PVC
 
     # Pátio da frente: pallets de tijolo baiano e vergalhões

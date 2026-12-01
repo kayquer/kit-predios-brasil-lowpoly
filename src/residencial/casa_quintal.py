@@ -65,7 +65,7 @@ def construir():
     qx0, qx1 = bx1 + 0.01, W / 2 - 0.01
     qc = (qx0 + qx1) / 2
     L.caixa((qx1 - qx0, yb + 0.03 - (yf + 0.02), 0.008), (qc, (yb + 0.03 + yf + 0.02) / 2, piso), 'grama')
-    L.caixa((0.12, -(yf + 0.02) + (-D / 2 + 0.05), 0.006), (qc - 0.05, (yf + 0.02 - D / 2 + 0.05) / 2, piso),
+    L.caixa((0.12, (yf + 0.02) - (-D / 2 + 0.05), 0.006), (qc - 0.05, (yf + 0.02 - D / 2 + 0.05) / 2, piso),
             'concreto')
 
     # Mangueira com mangas no fundo do quintal

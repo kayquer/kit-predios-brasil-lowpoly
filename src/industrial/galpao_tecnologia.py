@@ -40,7 +40,7 @@ def construir():
     L.caixa((0.16, 0.16, ht + 0.12), (x0 + 0.07, y0 + 0.07, 0), 'turquesa_fachada', chanfro=0.008)
     L.placa(0.04, ht - 0.12, (x0 + 0.07, y0 - 0.01, ht / 2), 'vidro', 'frente', espessura=0.012)
     # entrada envidraçada e marquise
-    L.placa(0.26, 0.2, (0.08, y0 + 0.02, 0.1), 'vidro', 'frente', espessura=0.02)
+    L.placa(0.26, 0.2, (0.08, y0 + 0.02, 0.1), 'vidro', 'frente', espessura=0.024)   # 4 mm à frente da laje
     L.caixa((0.36, 0.1, 0.02), (0.08, y0 - 0.03, 0.24), 'concreto_claro')
     for sx in (-0.15, 0.15):
         L.caixa((0.015, 0.015, 0.24), (0.08 + sx, y0 - 0.065, 0), 'metal_escuro')

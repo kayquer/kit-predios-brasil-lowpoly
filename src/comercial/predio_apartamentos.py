@@ -45,7 +45,7 @@ def construir():
         for sx in (-1, 1):
             cx = sx * 0.235
             # porta de vidro da sacada
-            L.placa(0.13, 0.15, (cx - sx * 0.03, frente, zb + 0.17), 'vidro_escuro', 'frente', espessura=0.01)
+            L.placa(0.13, 0.15, (cx - sx * 0.03, frente, zb + 0.17), 'vidro_escuro', 'frente', espessura=0.012)  # 2 mm à frente da faixa
             # laje + mureta branca + grade de ferro em cima
             L.caixa((0.28, 0.09, 0.02), (cx, frente - 0.045, zb), 'parede')
             L.caixa((0.28, 0.014, 0.045), (cx, frente - 0.083, zb + 0.02), 'parede')

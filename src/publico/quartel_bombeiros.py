@@ -22,7 +22,7 @@ def caminhao(x, y, z0):
     L.caixa((cw, 0.13, 0.13), (x, y + 0.065, z0 + 0.035), V, chanfro=0.01)        # cabine
     L.placa(cw - 0.04, 0.05, (x, y, z0 + 0.145), 'vidro_escuro', 'frente', espessura=0.01)
     L.caixa((cw, 0.30, 0.15), (x, y + 0.13 + 0.15, z0 + 0.035), V, chanfro=0.01)  # baú de equipamentos
-    L.caixa((cw + 0.006, 0.43, 0.018), (x, y + 0.215, z0 + 0.085), 'parede')        # faixa branca
+    L.caixa((cw + 0.006, 0.436, 0.018), (x, y + 0.215, z0 + 0.085), 'parede')       # faixa branca (3 mm além da frente e do fundo)
     L.caixa((cw + 0.01, 0.025, 0.03), (x, y - 0.01, z0 + 0.03), 'metal')            # para-choque
     L.caixa((0.08, 0.025, 0.02), (x, y + 0.03, z0 + 0.165), 'azul_policia')        # giroflex
     L.caixa((0.10, 0.30, 0.02), (x, y + 0.28, z0 + 0.185), 'metal')                 # escada no teto

@@ -34,7 +34,7 @@ def construir():
     L.caixa((lx - 0.04, ly - 0.04, 0.008), (bx, by, z2 + 0.05), 'concreto')
     # empenas cegas brancas nas pontas
     for sx in (-1, 1):
-        L.caixa((0.04, ly + 0.01, z2 - z1), (bx + sx * (lx / 2 - 0.02), by, z1), 'parede')
+        L.caixa((0.044, ly + 0.01, z2 - z1), (bx + sx * (lx / 2 - 0.018), by, z1), 'parede')   # 4 mm para fora do vidro
     # brises verticais na frente
     n = 16
     for k in range(n):

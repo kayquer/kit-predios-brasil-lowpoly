@@ -34,7 +34,7 @@ def construir():
     L.cilindro(rf + 0.02, zc - zf, (0, 0, zf), 'parede', lados=16, r_topo=rt)
     L.cilindro(rt, zt - zc, (0, 0, zc), 'parede', lados=16)
     L.cilindro(rt + 0.008, 0.1, (0, 0, zc + 0.1), 'fibra_azul', lados=16)
-    L.cilindro(rt + 0.01, 0.025, (0, 0, zt - 0.025), 'concreto', lados=16)       # beiral
+    L.cilindro(rt + 0.01, 0.027, (0, 0, zt - 0.025), 'concreto', lados=16)       # beiral (2 mm acima do topo da taça)
     L.cilindro(rt - 0.02, 0.07, (0, 0, zt), 'concreto', lados=16, r_topo=0.1)      # tampa cônica
     L.cilindro(0.1, 0.05, (0, 0, zt + 0.07), 'concreto_escuro', lados=8)          # alçapão
     L.cano((0, 0, zt + 0.12), (0, 0, zt + 0.24), 0.008, 'metal_escuro', lados=4)   # para-raios
