@@ -1,6 +1,6 @@
 # Low Poly Brazil Buildings Kit: free CC0 low poly 3D buildings of a Brazilian town
 
-🇬🇧 English · **🇧🇷 [Leia em português](README.pt-BR.md)**
+🇬🇧 English · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 [Español](README.es.md)
 
 ![Every building of the Low Poly Brazil Buildings Kit side by side: houses, apartment blocks, shops, towers, sheds, factories and public buildings of a Brazilian town](previews/capa.jpg)
 

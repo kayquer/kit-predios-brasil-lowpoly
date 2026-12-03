@@ -1,6 +1,6 @@
 # Kit Prédios Brasil Low Poly: prédios 3D low poly de cidade brasileira, livres (CC0)
 
-**🇬🇧 [Read in English](README.md)** · 🇧🇷 Português
+🇬🇧 [English](README.md) · 🇧🇷 Português · 🇪🇸 [Español](README.es.md)
 
 ![Todos os prédios do Kit Prédios Brasil Low Poly lado a lado: casas, prédios de apartamentos, comércio, torres, galpões, fábricas e prédios públicos de uma cidade brasileira](previews/capa.jpg)
 
