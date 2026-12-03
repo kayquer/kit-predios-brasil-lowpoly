@@ -2,7 +2,7 @@
 
 🇬🇧 [English](README.md) · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 **Español**
 
-**[Descargar gratis en itch.io](https://kkyqr.itch.io/low-poly-brazil-buildings-kit)** (donación opcional)
+**[Descarga gratuita](https://kkyqr.itch.io/low-poly-brazil-buildings-kit)** (donación opcional)
 
 **Low Poly Brazil Buildings Kit** (Kit Prédios Brasil Low Poly) es un paquete gratuito y de dominio público (CC0 1.0) con **45 edificios 3D low poly en glTF/GLB** con aspecto de ciudad brasileña: casas de una planta con tejas de barro, muro y portón de hierro, casas de dos plantas, casas de ladrillo con depósito de agua azul en la azotea, edificios de azulejos de los años 70, panadería de esquina con toldo a rayas, torres de vidrio, naves de fibrocemento, fábrica con techo en diente de sierra, depósito de agua en forma de copa, escuela con cancha cubierta, cuartel de bomberos y puerto fluvial. Todos tienen como máximo 1.500 triángulos, colores planos y ninguna textura.
 
