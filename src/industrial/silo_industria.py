@@ -96,6 +96,8 @@ def construir():
         L.cano((sx * 0.7, sy - r - 0.02, 0.3), (sx * 0.7, sy - r - 0.02, 0.1), 0.02, 'amarelo', lados=6)
     L.caixa((0.04, 0.04, 0.3), (0.0, 0.0, 0), 'metal_escuro')
     L.caixa((0.42, 0.04, 0.02), (0.0, 0.0, 0.28), 'metal_escuro')
+    for ob in L._objetos:                 # centra a caixa envolvente em y (o lote encaixa pela caixa)
+        ob.location.y += 0.038
 
 
 L.principal(__file__, construir)

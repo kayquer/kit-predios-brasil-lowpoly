@@ -1,5 +1,5 @@
-"""Instituto público de pesquisa no estilo modernista brasileiro (Embrapa, Fiocruz): bloco branco de dois andares sobre
-pilotis com brises verticais na fachada, painel de azulejos azul e branco na empena, estufa de vidro com canteiros
+"""Instituto público de pesquisa no estilo modernista brasileiro: bloco branco de dois andares sobre pilotis
+com brises verticais na fachada, painel de azulejos azul e branco na empena, estufa de vidro com canteiros
 ao lado e caixa d'água de concreto sobre quatro pilares."""
 import math
 import os

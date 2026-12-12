@@ -9,11 +9,13 @@ https://github.com/user-attachments/assets/f1f6d303-0ec5-45eb-af1f-7ccd48e04417
 ▶️ **[Assista ao vídeo no YouTube](https://www.youtube.com/watch?v=HUA-u5IVFIA)** · **[Baixe no itch.io](https://kkyqr.itch.io/low-poly-brazil-buildings-kit)** (grátis, doação opcional)
 
 > **Resposta curta:** o Kit Prédios Brasil Low Poly é um pacote **livre, em domínio público (CC0 1.0)**, de
-> **45 prédios 3D low poly em glTF/GLB** com cara de **cidade brasileira**: casa térrea com telha de barro, muro e
-> portão de ferro, sobrado, casa de laje com tijolo baiano e caixa d'água azul, prédio de pastilha dos anos 70,
-> padaria de esquina com toldo listrado, torre de vidro de avenida, galpão de telha de fibrocimento, fábrica com
-> telhado shed, caixa d'água taça de cidade do interior, escola estadual com quadra coberta, quartel de bombeiros,
-> porto de rio, contêineres, tanques e chaminés. Todo modelo tem **no máximo 1.500 triângulos**, cores chapadas e
+> **60 prédios 3D low poly em glTF/GLB** com cara de **cidade brasileira**: casa térrea com telha de barro, muro e
+> portão de ferro, sobrado, casa de laje com tijolo baiano e caixa d'água azul, casa de taipa, sobrado colonial de
+> esquina, vila operária, casa de madeira do Sul, palafita, prédio de pastilha dos anos 70, edifício sobre pilotis
+> dos anos 50, padaria de esquina com toldo listrado, cinema art déco, posto de combustível, feira coberta, torre de
+> vidro de avenida, galpão de telha de fibrocimento, fábrica com telhado shed, caixa d'água taça de cidade do
+> interior, igreja matriz, prefeitura, mercado municipal, estação ferroviária, rodoviária, posto de saúde, escola
+> estadual com quadra coberta, quartel de bombeiros, porto de rio, contêineres, tanques e chaminés. Todo modelo tem **no máximo 1.500 triângulos**, cores chapadas e
 > nenhuma textura. Funciona em Godot, Unity, Unreal, three.js, Babylon.js e Blender. Uso comercial liberado e
 > atribuição opcional.
 
@@ -39,7 +41,7 @@ modifique e redistribua. Atribuição é opcional (veja [CITATION.cff](CITATION.
   pensado para câmera isométrica. Todo modelo fica centrado e apoiado em y = 0.
 - **Materiais:** um material por cor (PBR, só cor base, rugosidade 0,85). Para desenhar um bairro inteiro em poucas
   draw calls, converta as cores em cores de vértice e junte ou instancie os prédios.
-- **Orçamento:** prédios entre 700 e 1.460 triângulos; detalhes (contêineres, toldos, guarda-sóis, árvores) entre
+- **Orçamento:** prédios entre 580 e 1.460 triângulos; detalhes (contêineres, toldos, guarda-sóis, árvores) entre
   78 e 540. Todo arquivo tem menos de 100 KB.
 - **Combine** com os kits irmãos: [Kit Props Brasil Low Poly](https://github.com/kayquer/kit-props-brasil-lowpoly)
   (rua, natureza, sinais de poluição), [Kit Fauna Ameaçada Low Poly](https://github.com/kayquer/kit-fauna-ameacada-lowpoly)
@@ -49,31 +51,40 @@ modifique e redistribua. Atribuição é opcional (veja [CITATION.cff](CITATION.
 ## Catálogo
 
 <!-- catalogo:inicio -->
-**45 modelos** em 7 categorias.
+**60 modelos** em 7 categorias.
 
-### Residencial · Residential (9)
+### Residencial · Residential (14)
 
 ![Modelos 3D low poly: Residencial](previews/residencial.jpg)
 
 | | Modelo | Descrição | Tris |
 |---|---|---|---:|
 | <img src="previews/residencial/casa_alpendre.jpg" width="120" alt="Casa branca com barra azul e alpendre na frente"> | [`casa_alpendre`](models/residencial/casa_alpendre.glb) | Casa branca com barra azul e alpendre na frente | 984 |
+| <img src="previews/residencial/casa_colonial_esquina.jpg" width="120" alt="Sobrado colonial de esquina do centro histórico"> | [`casa_colonial_esquina`](models/residencial/casa_colonial_esquina.glb) | Sobrado colonial de esquina do centro histórico | 1030 |
 | <img src="previews/residencial/casa_dois_andares.jpg" width="120" alt="Casa nova de dois andares em creme e cinza grafite, com telhado de quatro águas de telha de barro, porta de vidro grande, ar-condicionado split na fachada, varanda gourmet com churrasqueira de tijolo e muro alto com portão de correr"> | [`casa_dois_andares`](models/residencial/casa_dois_andares.glb) | Casa nova de dois andares em creme e cinza grafite, com telhado de quatro águas de telha de barro, porta de vidro grande, ar-condicionado split na fachada, varanda gourmet com churrasqueira de tijolo e muro alto com portão de correr | 932 |
 | <img src="previews/residencial/casa_laje.jpg" width="120" alt="Casa de autoconstrução com laje"> | [`casa_laje`](models/residencial/casa_laje.glb) | Casa de autoconstrução com laje | 1100 |
+| <img src="previews/residencial/casa_madeira.jpg" width="120" alt="Casa de madeira do Sul, de tábua e mata-junta pintada de verde, sobre porão alto de pedra"> | [`casa_madeira`](models/residencial/casa_madeira.glb) | Casa de madeira do Sul, de tábua e mata-junta pintada de verde, sobre porão alto de pedra | 936 |
 | <img src="previews/residencial/casa_popular.jpg" width="120" alt="Casa popular de conjunto habitacional pintada de rosa pastel, pequena e simples, com telhado de duas águas de telha de barro, porta e duas janelas, murinho baixo na frente, padrão de luz e um pé de bananeira no quintal"> | [`casa_popular`](models/residencial/casa_popular.glb) | Casa popular de conjunto habitacional pintada de rosa pastel, pequena e simples, com telhado de duas águas de telha de barro, porta e duas janelas, murinho baixo na frente, padrão de luz e um pé de bananeira no quintal | 704 |
 | <img src="previews/residencial/casa_quintal.jpg" width="120" alt="Casa azul pastel com quintal ao lado"> | [`casa_quintal`](models/residencial/casa_quintal.glb) | Casa azul pastel com quintal ao lado | 1052 |
 | <img src="previews/residencial/casa_sobrado.jpg" width="120" alt="Sobrado verde-água de dois andares com oitão virado para a rua, telhado de duas águas de telha de barro, sacada com grade no andar de cima, garagem coberta ao lado e mureta com gradil e portão de ferro na frente"> | [`casa_sobrado`](models/residencial/casa_sobrado.glb) | Sobrado verde-água de dois andares com oitão virado para a rua, telhado de duas águas de telha de barro, sacada com grade no andar de cima, garagem coberta ao lado e mureta com gradil e portão de ferro na frente | 1284 |
+| <img src="previews/residencial/casa_taipa.jpg" width="120" alt="Casa de taipa (pau a pique) da roça"> | [`casa_taipa`](models/residencial/casa_taipa.glb) | Casa de taipa (pau a pique) da roça | 720 |
 | <img src="previews/residencial/casa_terrea.jpg" width="120" alt="Casa térrea de bairro pintada de amarelo pastel, com telhado de quatro águas de telha de barro, caixa d'água azul aparecendo atrás, janelas com grade, barra colorida no rodapé e muro baixo com portão de ferro na frente"> | [`casa_terrea`](models/residencial/casa_terrea.glb) | Casa térrea de bairro pintada de amarelo pastel, com telhado de quatro águas de telha de barro, caixa d'água azul aparecendo atrás, janelas com grade, barra colorida no rodapé e muro baixo com portão de ferro na frente | 1048 |
+| <img src="previews/residencial/palafita.jpg" width="120" alt="Palafita de beira de rio da Amazônia"> | [`palafita`](models/residencial/palafita.glb) | Palafita de beira de rio da Amazônia | 588 |
 | <img src="previews/residencial/sobrado_comercio.jpg" width="120" alt="Sobrado misto lilás pastel"> | [`sobrado_comercio`](models/residencial/sobrado_comercio.glb) | Sobrado misto lilás pastel | 1252 |
 | <img src="previews/residencial/sobrados_geminados.jpg" width="120" alt="Dois sobrados geminados lado a lado, um pêssego e outro azul pastel, cada um com portão de garagem de chapa, porta, marquise e janela com grade em cima, telhado contínuo de telha de barro dividido por uma parede corta-fogo"> | [`sobrados_geminados`](models/residencial/sobrados_geminados.glb) | Dois sobrados geminados lado a lado, um pêssego e outro azul pastel, cada um com portão de garagem de chapa, porta, marquise e janela com grade em cima, telhado contínuo de telha de barro dividido por uma parede corta-fogo | 1184 |
+| <img src="previews/residencial/vila_operaria.jpg" width="120" alt="Vila operária"> | [`vila_operaria`](models/residencial/vila_operaria.glb) | Vila operária | 948 |
 
-### Comércio e prédios · Commercial and apartment buildings (7)
+### Comércio e prédios · Commercial and apartment buildings (11)
 
 ![Modelos 3D low poly: Comércio e prédios](previews/comercial.jpg)
 
 | | Modelo | Descrição | Tris |
 |---|---|---|---:|
+| <img src="previews/comercial/cinema_artdeco.jpg" width="120" alt="Cinema de rua art déco"> | [`cinema_artdeco`](models/comercial/cinema_artdeco.glb) | Cinema de rua art déco | 744 |
+| <img src="previews/comercial/edificio_pilotis.jpg" width="120" alt="Edifício modernista dos anos 50 sobre pilotis"> | [`edificio_pilotis`](models/comercial/edificio_pilotis.glb) | Edifício modernista dos anos 50 sobre pilotis | 928 |
+| <img src="previews/comercial/galpao_feira.jpg" width="120" alt="Feira coberta de bairro"> | [`galpao_feira`](models/comercial/galpao_feira.glb) | Feira coberta de bairro | 1324 |
 | <img src="previews/comercial/padaria_toldo.jpg" width="120" alt="Padaria de esquina de dois andares"> | [`padaria_toldo`](models/comercial/padaria_toldo.glb) | Padaria de esquina de dois andares | 1024 |
+| <img src="previews/comercial/posto_combustivel.jpg" width="120" alt="Posto de combustível de bandeira branca"> | [`posto_combustivel`](models/comercial/posto_combustivel.glb) | Posto de combustível de bandeira branca | 968 |
 | <img src="previews/comercial/predio_apartamentos.jpg" width="120" alt="Prédio residencial de quatro andares sem elevador, estilo COHAB/BNH"> | [`predio_apartamentos`](models/comercial/predio_apartamentos.glb) | Prédio residencial de quatro andares sem elevador, estilo COHAB/BNH | 1176 |
 | <img src="previews/comercial/predio_banco.jpg" width="120" alt="Edifício comercial de quatro andares revestido de granito rosa"> | [`predio_banco`](models/comercial/predio_banco.glb) | Edifício comercial de quatro andares revestido de granito rosa | 964 |
 | <img src="previews/comercial/predio_hotel.jpg" width="120" alt="Hotel de centro de cidade com cinco andares"> | [`predio_hotel`](models/comercial/predio_hotel.glb) | Hotel de centro de cidade com cinco andares | 1328 |
@@ -89,7 +100,7 @@ modifique e redistribua. Atribuição é opcional (veja [CITATION.cff](CITATION.
 |---|---|---|---:|
 | <img src="previews/industrial/armazem_porto.jpg" width="120" alt="Armazém de porto"> | [`armazem_porto`](models/industrial/armazem_porto.glb) | Armazém de porto | 1316 |
 | <img src="previews/industrial/caixa_dagua_taca.jpg" width="120" alt="Caixa d'água elevada de concreto em forma de taça, das cidades do interior paulista e mineiro"> | [`caixa_dagua_taca`](models/industrial/caixa_dagua_taca.glb) | Caixa d'água elevada de concreto em forma de taça, das cidades do interior paulista e mineiro | 1300 |
-| <img src="previews/industrial/centro_pesquisa.jpg" width="120" alt="Instituto público de pesquisa no estilo modernista brasileiro (Embrapa, Fiocruz)"> | [`centro_pesquisa`](models/industrial/centro_pesquisa.glb) | Instituto público de pesquisa no estilo modernista brasileiro (Embrapa, Fiocruz) | 1344 |
+| <img src="previews/industrial/centro_pesquisa.jpg" width="120" alt="Instituto público de pesquisa no estilo modernista brasileiro"> | [`centro_pesquisa`](models/industrial/centro_pesquisa.glb) | Instituto público de pesquisa no estilo modernista brasileiro | 1344 |
 | <img src="previews/industrial/deposito.jpg" width="120" alt="Depósito de material de construção"> | [`deposito`](models/industrial/deposito.glb) | Depósito de material de construção | 910 |
 | <img src="previews/industrial/fabrica.jpg" width="120" alt="Fábrica de tijolinho aparente com telhado shed (dente de serra) de fibrocimento e vidraças viradas para a frente, chaminé alta de tijolo com anéis, bloco administrativo de dois andares pintado de creme na frente e portão de carga com um caminhão baú encostado"> | [`fabrica`](models/industrial/fabrica.glb) | Fábrica de tijolinho aparente com telhado shed (dente de serra) de fibrocimento e vidraças viradas para a frente, chaminé alta de tijolo com anéis, bloco administrativo de dois andares pintado de creme na frente e portão de carga com um caminhão baú encostado | 1392 |
 | <img src="previews/industrial/galpao_carga.jpg" width="120" alt="Galpão de distribuição (centro de distribuição)"> | [`galpao_carga`](models/industrial/galpao_carga.glb) | Galpão de distribuição (centro de distribuição) | 1096 |
@@ -99,7 +110,7 @@ modifique e redistribua. Atribuição é opcional (veja [CITATION.cff](CITATION.
 | <img src="previews/industrial/oficina.jpg" width="120" alt="Oficina mecânica de bairro"> | [`oficina`](models/industrial/oficina.glb) | Oficina mecânica de bairro | 1344 |
 | <img src="previews/industrial/silo_industria.jpg" width="120" alt="Indústria de alimentos (fábrica de ração ou beneficiadora de grãos)"> | [`silo_industria`](models/industrial/silo_industria.glb) | Indústria de alimentos (fábrica de ração ou beneficiadora de grãos) | 1236 |
 
-### Prédios públicos · Public buildings (5)
+### Prédios públicos · Public buildings (11)
 
 ![Modelos 3D low poly: Prédios públicos](previews/publico.jpg)
 
@@ -107,9 +118,15 @@ modifique e redistribua. Atribuição é opcional (veja [CITATION.cff](CITATION.
 |---|---|---|---:|
 | <img src="previews/publico/delegacia.jpg" width="120" alt="Delegacia/base da polícia"> | [`delegacia`](models/publico/delegacia.glb) | Delegacia/base da polícia | 808 |
 | <img src="previews/publico/escola_estadual.jpg" width="120" alt="Escola estadual térrea em L com barrado verde, janelas basculantes, corredor coberto, muro com portão, quadra poliesportiva com cobertura em arco e mastro com a bandeira verde-amarela"> | [`escola_estadual`](models/publico/escola_estadual.glb) | Escola estadual térrea em L com barrado verde, janelas basculantes, corredor coberto, muro com portão, quadra poliesportiva com cobertura em arco e mastro com a bandeira verde-amarela | 1176 |
-| <img src="previews/publico/escola_tecnica.jpg" width="120" alt="Escola técnica no estilo ETEC/Instituto Federal"> | [`escola_tecnica`](models/publico/escola_tecnica.glb) | Escola técnica no estilo ETEC/Instituto Federal | 1128 |
+| <img src="previews/publico/escola_tecnica.jpg" width="120" alt="Escola técnica pública (estadual ou federal)"> | [`escola_tecnica`](models/publico/escola_tecnica.glb) | Escola técnica pública (estadual ou federal) | 1128 |
+| <img src="previews/publico/estacao_ferroviaria.jpg" width="120" alt="Estação ferroviária antiga do interior"> | [`estacao_ferroviaria`](models/publico/estacao_ferroviaria.glb) | Estação ferroviária antiga do interior | 1396 |
+| <img src="previews/publico/igreja_matriz.jpg" width="120" alt="Igreja matriz de cidade do interior"> | [`igreja_matriz`](models/publico/igreja_matriz.glb) | Igreja matriz de cidade do interior | 1346 |
+| <img src="previews/publico/mercado_municipal.jpg" width="120" alt="Mercado municipal antigo"> | [`mercado_municipal`](models/publico/mercado_municipal.glb) | Mercado municipal antigo | 1216 |
 | <img src="previews/publico/porto.jpg" width="120" alt="Porto de rio"> | [`porto`](models/publico/porto.glb) | Porto de rio | 1460 |
+| <img src="previews/publico/posto_saude.jpg" width="120" alt="Posto de saúde de bairro"> | [`posto_saude`](models/publico/posto_saude.glb) | Posto de saúde de bairro | 980 |
+| <img src="previews/publico/prefeitura.jpg" width="120" alt="Prefeitura neoclássica de dois andares, rosa-antigo com cunhais e cimalhas brancas"> | [`prefeitura`](models/publico/prefeitura.glb) | Prefeitura neoclássica de dois andares, rosa-antigo com cunhais e cimalhas brancas | 1338 |
 | <img src="previews/publico/quartel_bombeiros.jpg" width="120" alt="Quartel do Corpo de Bombeiros vermelho e branco com dois portões largos (um aberto, com o caminhão vermelho saindo), pátio de manobra com faixas amarelas, hidrante e torre de treino alta e fina ao lado"> | [`quartel_bombeiros`](models/publico/quartel_bombeiros.glb) | Quartel do Corpo de Bombeiros vermelho e branco com dois portões largos (um aberto, com o caminhão vermelho saindo), pátio de manobra com faixas amarelas, hidrante e torre de treino alta e fina ao lado | 1096 |
+| <img src="previews/publico/rodoviaria.jpg" width="120" alt="Rodoviária de cidade pequena"> | [`rodoviaria`](models/publico/rodoviaria.glb) | Rodoviária de cidade pequena | 1300 |
 
 ### Verde de calçada · Street greenery (3)
 

@@ -82,7 +82,7 @@ def construir():
         L.cilindro(0.025, 0.05, (x, cy0 + 0.06, 0.05), 'escuro', lados=6)
         L.cilindro(0.035, 0.012, (x, cy0 + 0.06, 0.09), 'escuro', lados=6)
     for x in (-0.6, 0.0, 0.6):
-        L.cilindro(0.035, 0.025, (x, cy0 + 0.02, 0.02), 'escuro', lados=8,
+        L.cilindro(0.035, 0.025, (x, cy0 + 0.02, 0.035), 'escuro', lados=8,
                    rot=(90, 0, 0))
     # contêineres empilhados no cais
     conteiner(-0.62, -0.28, 0.05, 'laranja')

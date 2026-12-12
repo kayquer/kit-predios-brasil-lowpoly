@@ -48,12 +48,40 @@
   "kb": 32.2,
   "descricao": "Dois tanques cilíndricos verticais brancos de usina de etanol, com faixa verde, teto cônico, passarela entre os topos, escada em espiral com corrimão amarelo e bacia de contenção de concreto."
  },
+ "comercial/cinema_artdeco": {
+  "categoria": "comercial",
+  "id": "cinema_artdeco",
+  "tris": 744,
+  "kb": 50.3,
+  "descricao": "Cinema de rua art déco: fachada verde-água escalonada mais alta que a sala, frisos brancos, aleta vertical vermelha com lâmpadas (sem letras), marquise com faixa de luzes, cartazes de cor, bilheteria no meio e sala comprida atrás com telhado baixo e saída de emergência."
+ },
+ "comercial/edificio_pilotis": {
+  "categoria": "comercial",
+  "id": "edificio_pilotis",
+  "tris": 928,
+  "kb": 55.8,
+  "descricao": "Edifício modernista dos anos 50 sobre pilotis: térreo livre com pilares redondos e hall de vidro, cinco andares com brise-soleil vertical na fachada, empena lateral de pastilha com painel de azulejos geométricos, cobertura em casca curva de concreto e jardim tropical em volta."
+ },
+ "comercial/galpao_feira": {
+  "categoria": "comercial",
+  "id": "galpao_feira",
+  "tris": 1324,
+  "kb": 83.2,
+  "descricao": "Feira coberta de bairro: cobertura metálica verde em arco sobre pilares, sem paredes, e por baixo duas filas de bancas com lonas coloridas, frutas e verduras nas bancadas e caixotes de madeira empilhados."
+ },
  "comercial/padaria_toldo": {
   "categoria": "comercial",
   "id": "padaria_toldo",
   "tris": 1024,
   "kb": 65.1,
   "descricao": "Padaria de esquina de dois andares: térreo amarelo com balcão aberto e vitrine, porta de aço de enrolar meio aberta, toldo listrado vermelho e branco nas duas fachadas, mesinhas de plástico na calçada e moradia verde-água em cima com janelas gradeadas, telhado de barro e caixa d'água azul."
+ },
+ "comercial/posto_combustivel": {
+  "categoria": "comercial",
+  "id": "posto_combustivel",
+  "tris": 968,
+  "kb": 60.9,
+  "descricao": "Posto de combustível de bandeira branca: cobertura plana grande sobre quatro pilares, duas ilhas de bombas, loja de conveniência com vitrine, calibrador, totem de faixas de cor sem texto nem preços, piso de concreto e um carro abastecendo."
  },
  "comercial/predio_apartamentos": {
   "categoria": "comercial",
@@ -87,7 +115,7 @@
   "categoria": "comercial",
   "id": "torre_alta",
   "tris": 1224,
-  "kb": 79.0,
+  "kb": 78.9,
   "descricao": "Prédio residencial alto de condomínio com dezoito andares: sacadas em todos os andares contornando a frente e a lateral (grade de ferro e vidro alternados), pilares terracota sobre fachada bege, térreo em pilotis com guarita, muro com grade, piscina pequena e palmeiras, caixa d'água e casa de máquinas no topo."
  },
  "comercial/torre_escritorios": {
@@ -116,7 +144,7 @@
   "id": "centro_pesquisa",
   "tris": 1344,
   "kb": 85.4,
-  "descricao": "Instituto público de pesquisa no estilo modernista brasileiro (Embrapa, Fiocruz): bloco branco de dois andares sobre pilotis com brises verticais na fachada, painel de azulejos azul e branco na empena, estufa de vidro com canteiros ao lado e caixa d'água de concreto sobre quatro pilares."
+  "descricao": "Instituto público de pesquisa no estilo modernista brasileiro: bloco branco de dois andares sobre pilotis com brises verticais na fachada, painel de azulejos azul e branco na empena, estufa de vidro com canteiros ao lado e caixa d'água de concreto sobre quatro pilares."
  },
  "industrial/deposito": {
   "categoria": "industrial",
@@ -136,7 +164,7 @@
   "categoria": "industrial",
   "id": "galpao_carga",
   "tris": 1096,
-  "kb": 63.3,
+  "kb": 63.2,
   "descricao": "Galpão de distribuição (centro de distribuição): caixa de chapa metálica cinza-clara com faixa laranja, platibanda na frente com o escritório envidraçado, telha metálica trapezoidal de duas águas e, na lateral, três docas de carga com portas altas, vedação preta, marquise e plataforma de concreto com faixa amarela de segurança."
  },
  "industrial/galpao_comprido": {
@@ -214,7 +242,28 @@
   "id": "escola_tecnica",
   "tris": 1128,
   "kb": 73.0,
-  "descricao": "Escola técnica no estilo ETEC/Instituto Federal: prédio de dois andares de tijolo aparente com faixas azuis e caixa d'água no terraço, oficina anexa com telhado shed envidraçado e bicicletário na frente."
+  "descricao": "Escola técnica pública (estadual ou federal): prédio de dois andares de tijolo aparente com faixas azuis e caixa d'água no terraço, oficina anexa com telhado shed envidraçado e bicicletário na frente."
+ },
+ "publico/estacao_ferroviaria": {
+  "categoria": "publico",
+  "id": "estacao_ferroviaria",
+  "tris": 1396,
+  "kb": 82.1,
+  "descricao": "Estação ferroviária antiga do interior: prédio amarelo com cunhais brancos e telhado de quatro águas, corpo central com frontão e relógio sem números, plataforma com cobertura sobre colunas de ferro verdes e lambrequim recortado, armazém de tijolo ao lado, caixa d'água de locomotiva e trilhos com dormentes na frente."
+ },
+ "publico/igreja_matriz": {
+  "categoria": "publico",
+  "id": "igreja_matriz",
+  "tris": 1346,
+  "kb": 80.7,
+  "descricao": "Igreja matriz de cidade do interior: nave branca com cunhais e cornijas ocre, frontão triangular, torre central com sineira de arcos, coruchéu de quatro águas azul e cruz dourada, sacristia ao lado, escadaria e duas palmeiras-imperiais no adro."
+ },
+ "publico/mercado_municipal": {
+  "categoria": "publico",
+  "id": "mercado_municipal",
+  "tris": 1216,
+  "kb": 71.9,
+  "descricao": "Mercado municipal antigo: prédio ocre de pé-direito alto com arcada na fachada, pilastras e cimalha brancas, frontão central, torrinhas nos cantos da frente, lanternim com janelas no telhado e caixotes de frutas na porta."
  },
  "publico/porto": {
   "categoria": "publico",
@@ -223,6 +272,20 @@
   "kb": 91.8,
   "descricao": "Porto de rio: cais de concreto com defensas de pneu e cabeços, armazém azul, guindaste de pórtico amarelo içando um contêiner, pilhas de contêineres coloridos e barcaça com empurrador encostada (a água fica na frente)."
  },
+ "publico/posto_saude": {
+  "categoria": "publico",
+  "id": "posto_saude",
+  "tris": 980,
+  "kb": 64.8,
+  "descricao": "Posto de saúde de bairro: térreo branco com barrado e faixa verdes, telhado de telha de barro, marquise de concreto na entrada, rampa com corrimão, painel de cobogó no lado, caixa d'água metálica sobre torre e ambulância estacionada (sem cruz nem texto)."
+ },
+ "publico/prefeitura": {
+  "categoria": "publico",
+  "id": "prefeitura",
+  "tris": 1338,
+  "kb": 83.2,
+  "descricao": "Prefeitura neoclássica de dois andares, rosa-antigo com cunhais e cimalhas brancas: pórtico central de quatro colunas com frontão triangular, escadaria, platibanda com balaústres, mirante com cúpula no telhado e três mastros com bandeiras de cor no jardim da frente."
+ },
  "publico/quartel_bombeiros": {
   "categoria": "publico",
   "id": "quartel_bombeiros",
@@ -230,12 +293,26 @@
   "kb": 71.6,
   "descricao": "Quartel do Corpo de Bombeiros vermelho e branco com dois portões largos (um aberto, com o caminhão vermelho saindo), pátio de manobra com faixas amarelas, hidrante e torre de treino alta e fina ao lado."
  },
+ "publico/rodoviaria": {
+  "categoria": "publico",
+  "id": "rodoviaria",
+  "tris": 1300,
+  "kb": 77.7,
+  "descricao": "Rodoviária de cidade pequena: prédio baixo de guichês e lanchonete, cobertura de concreto dobrada em zigue-zague sobre a plataforma, pilares redondos, bancos, baias com faixa amarela, totem com relógio sem números e um ônibus encostado."
+ },
  "residencial/casa_alpendre": {
   "categoria": "residencial",
   "id": "casa_alpendre",
   "tris": 984,
   "kb": 64.4,
   "descricao": "Casa branca com barra azul e alpendre na frente: varanda de piso vermelho coberta pelo telhado de telha de barro que desce sobre pilares de madeira, rede colorida, cadeira de balanço, janelas de madeira azuis e murinho baixo."
+ },
+ "residencial/casa_colonial_esquina": {
+  "categoria": "residencial",
+  "id": "casa_colonial_esquina",
+  "tris": 1030,
+  "kb": 60.8,
+  "descricao": "Sobrado colonial de esquina do centro histórico: canto chanfrado com porta, paredes caiadas, portas altas azuis com bandeira no térreo, janelas com balcão de ferro no andar de cima, cantaria de pedra, cimalha e telhado de quatro águas de telha colonial com beiral, sobre calçada de pedra."
  },
  "residencial/casa_dois_andares": {
   "categoria": "residencial",
@@ -251,6 +328,13 @@
   "kb": 74.8,
   "descricao": "Casa de autoconstrução com laje: metade no reboco cru e metade em tijolo baiano aparente com pilares e vigas de concreto, laje plana com ferros de espera, caixa d'água azul, puxadinho em tijolo, varal e escada externa de concreto."
  },
+ "residencial/casa_madeira": {
+  "categoria": "residencial",
+  "id": "casa_madeira",
+  "tris": 936,
+  "kb": 60.6,
+  "descricao": "Casa de madeira do Sul, de tábua e mata-junta pintada de verde, sobre porão alto de pedra: telhado íngreme com empena para a frente e lambrequim branco recortado, janelas com venezianas vermelhas, varanda lateral com guarda-corpo e escada de madeira, chaminé de tijolo e uma araucária no quintal."
+ },
  "residencial/casa_popular": {
   "categoria": "residencial",
   "id": "casa_popular",
@@ -262,7 +346,7 @@
   "categoria": "residencial",
   "id": "casa_quintal",
   "tris": 1052,
-  "kb": 74.7,
+  "kb": 74.6,
   "descricao": "Casa azul pastel com quintal ao lado: telhado de duas águas de telha de barro com o oitão para a rua, janelas com grade, mangueira carregada de mangas, varal com roupas, casinha de cachorro e muro com portão de ferro."
  },
  "residencial/casa_sobrado": {
@@ -272,12 +356,26 @@
   "kb": 80.0,
   "descricao": "Sobrado verde-água de dois andares com oitão virado para a rua, telhado de duas águas de telha de barro, sacada com grade no andar de cima, garagem coberta ao lado e mureta com gradil e portão de ferro na frente."
  },
+ "residencial/casa_taipa": {
+  "categoria": "residencial",
+  "id": "casa_taipa",
+  "tris": 720,
+  "kb": 49.7,
+  "descricao": "Casa de taipa (pau a pique) da roça: paredes de barro com um resto de caiação branca e barrado azul, um pedaço do trançado de varas aparecendo, telhado de telha colonial com beiral largo, janelas e porta de tábua, chaminé do fogão a lenha, monte de lenha, cerca de varas, pé de mamão e pilão no terreiro."
+ },
  "residencial/casa_terrea": {
   "categoria": "residencial",
   "id": "casa_terrea",
   "tris": 1048,
   "kb": 67.5,
   "descricao": "Casa térrea de bairro pintada de amarelo pastel, com telhado de quatro águas de telha de barro, caixa d'água azul aparecendo atrás, janelas com grade, barra colorida no rodapé e muro baixo com portão de ferro na frente."
+ },
+ "residencial/palafita": {
+  "categoria": "residencial",
+  "id": "palafita",
+  "tris": 588,
+  "kb": 40.1,
+  "descricao": "Palafita de beira de rio da Amazônia: casa de tábuas pintadas de turquesa com janelas amarelas sobre esteios de madeira, assoalho com varanda, guarda-corpo e rede, telhado de duas águas de telha metálica vermelha, caixa d'água azul, passarela de tábuas até a margem e uma canoa na água."
  },
  "residencial/sobrado_comercio": {
   "categoria": "residencial",
@@ -292,6 +390,13 @@
   "tris": 1184,
   "kb": 79.3,
   "descricao": "Dois sobrados geminados lado a lado, um pêssego e outro azul pastel, cada um com portão de garagem de chapa, porta, marquise e janela com grade em cima, telhado contínuo de telha de barro dividido por uma parede corta-fogo."
+ },
+ "residencial/vila_operaria": {
+  "categoria": "residencial",
+  "id": "vila_operaria",
+  "tris": 948,
+  "kb": 62.6,
+  "descricao": "Vila operária: fileira de quatro casinhas térreas geminadas coladas na calçada, cada uma de uma cor, com porta e janela gradeada, platibanda com frisos e frontãozinho, pilastras brancas separando as casas, telhado contínuo de telha de barro e uma chaminé de tijolo para cada casa."
  },
  "verde/arvore_ipe": {
   "categoria": "verde",

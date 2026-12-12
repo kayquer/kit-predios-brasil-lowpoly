@@ -99,7 +99,7 @@ def construir():
         z = piso + 0.035 + k * 0.045
         L.caixa((gtx1 - gtx0 + 0.04, 0.006, 0.022), ((gtx0 + gtx1) / 2 + 0.02, my - 0.043, z), 'madeira')
     L.caixa((gtx1 - gtx0 + 0.2, 0.02, 0.01), ((gtx0 + gtx1) / 2 + 0.1, my - 0.03, piso), 'metal_escuro')  # trilho
-    L.caixa((0.06, 0.03, 0.03), (-0.43 + 0.0, my - 0.03, piso + mh + 0.015), 'escuro')            # interfone/luz
+    L.caixa((0.06, 0.03, 0.03), (-0.535, my - 0.03, piso + mh + 0.015), 'escuro')            # interfone/luz
     # Muros laterais
     for x in (-W / 2 + 0.02, W / 2 - 0.02):
         L.caixa((0.035, yf - my - 0.04, mh), (x, (yf - 0.04 + my) / 2 + 0.02, piso), 'concreto')

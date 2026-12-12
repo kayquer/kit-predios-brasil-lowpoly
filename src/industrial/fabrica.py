@@ -67,7 +67,7 @@ def construir():
     # Portão de carga na frente
     gxp = 0.22
     L.placa(0.3, 0.36, (gxp, y0, 0.18), 'ferro_enrolar', 'frente', espessura=0.02)
-    L.placa(0.36, 0.05, (gxp, y0 - 0.005, 0.39), 'parede', 'frente', espessura=0.03)
+    L.placa(0.36, 0.05, (gxp, y0, 0.385), 'parede', 'frente', espessura=0.03)
     L.placa(0.3, 0.01, (gxp, y0 - 0.012, 0.12), 'metal_escuro', 'frente', espessura=0.006)
     L.placa(0.3, 0.01, (gxp, y0 - 0.012, 0.24), 'metal_escuro', 'frente', espessura=0.006)
     caminhao(gxp, -0.37)

@@ -19,6 +19,7 @@ Convenções:
 import json
 import math
 import os
+import struct
 import sys
 
 import bmesh
@@ -558,6 +559,37 @@ def triangulos():
     return total
 
 
+GERADOR = 'kit-predios-brasil-lowpoly'
+
+
+def _neutralizar_glb(caminho):
+    """Troca asset.generator por um nome neutro e tira `extras` do JSON do .glb (sem mexer no buffer binário)."""
+    with open(caminho, 'rb') as f:
+        dados = f.read()
+    tam = struct.unpack_from('<I', dados, 12)[0]
+    js = json.loads(dados[20:20 + tam].decode('utf-8'))
+    js.setdefault('asset', {})['generator'] = GERADOR
+
+    def sem_extras(o):
+        if isinstance(o, dict):
+            o.pop('extras', None)
+            for v in o.values():
+                sem_extras(v)
+        elif isinstance(o, list):
+            for v in o:
+                sem_extras(v)
+    sem_extras(js)
+    novo = json.dumps(js, ensure_ascii=False, separators=(',', ':')).encode('utf-8')
+    novo += b' ' * (-len(novo) % 4)
+    resto = dados[20 + tam:]
+    total = 12 + 8 + len(novo) + len(resto)
+    with open(caminho, 'wb') as f:
+        f.write(struct.pack('<4sII', b'glTF', 2, total))
+        f.write(struct.pack('<I4s', len(novo), b'JSON'))
+        f.write(novo)
+        f.write(resto)
+
+
 def exportar(saida):
     _aplicar_e_juntar()
     tris = triangulos()
@@ -576,6 +608,7 @@ def exportar(saida):
         export_animations=False,
         export_extras=False,
     )
+    _neutralizar_glb(saida)
     kb = os.path.getsize(saida) / 1024
     print('MODELO ' + json.dumps({'arquivo': os.path.basename(saida), 'tris': tris, 'kb': round(kb, 1)}))
     return tris

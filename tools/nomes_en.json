@@ -43,5 +43,20 @@
  "carga/tanque": "Horizontal fuel/ethanol tank on concrete saddles",
  "carga/tanque_grande": "Two vertical ethanol tanks with catwalk and spiral stair",
  "carga/chamine_grande": "Thick brick chimney of an old kiln or sugar mill",
- "carga/chamine_media": "Thin metal chimney with red and white bands"
+ "carga/chamine_media": "Thin metal chimney with red and white bands",
+ "residencial/casa_taipa": "Wattle-and-daub (pau a pique) farmhouse with wood-stove chimney, stick fence and papaya tree",
+ "residencial/casa_colonial_esquina": "Colonial corner townhouse with cut corner, tall blue doors and iron balconies",
+ "residencial/vila_operaria": "Row of four attached workers' cottages in pastel colors with parapets and chimneys",
+ "residencial/casa_madeira": "Southern Brazilian wooden house on a stone basement with scalloped gable trim and araucaria",
+ "residencial/palafita": "Amazon stilt house over the river with plank walkway, hammock and canoe",
+ "comercial/edificio_pilotis": "1950s modernist building on pilotis with brise-soleil and tiled side wall",
+ "comercial/posto_combustivel": "Unbranded gas station with flat canopy, pump islands and convenience store",
+ "comercial/cinema_artdeco": "Art deco street cinema with stepped facade, vertical fin and marquee lights",
+ "comercial/galpao_feira": "Covered street market with arched green roof and colorful produce stalls",
+ "publico/igreja_matriz": "Main town church with central bell tower, blue spire and imperial palms",
+ "publico/mercado_municipal": "Old municipal market with arcade, central pediment, corner turrets and roof lantern",
+ "publico/rodoviaria": "Small-town bus station with folded concrete canopy, clock tower and bus",
+ "publico/posto_saude": "Neighborhood health clinic with entrance canopy, ramp, cobogó panel and ambulance",
+ "publico/estacao_ferroviaria": "Old railway station with platform canopy, clock, brick storehouse and water tower",
+ "publico/prefeitura": "Neoclassical city hall with columned portico, balustrade, cupola and flagpoles"
 }

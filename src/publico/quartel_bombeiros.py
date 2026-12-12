@@ -49,14 +49,14 @@ def construir():
     L.caixa((w - 0.02, d - 0.02, 0.02), (cx, cy, z0 + 0.51), 'concreto_escuro')    # laje
     platibanda(cx, cy, w + 0.02, d + 0.02, z0 + 0.50, 0.06, V)
     # Portão aberto (vão escuro) e portão fechado (vermelho com faixa de visores)
-    L.placa(0.30, 0.25, (-0.43, frente, z0 + 0.25), 'escuro', 'frente', espessura=0.01)
+    L.placa(0.30, 0.25, (-0.43, frente, z0 + 0.125), 'escuro', 'frente', espessura=0.01)
     L.placa(0.33, 0.015, (-0.43, frente, z0 + 0.265), 'metal_escuro', 'frente', espessura=0.03)
-    L.placa(0.30, 0.25, (-0.06, frente, z0 + 0.25), V, 'frente')
+    L.placa(0.30, 0.25, (-0.06, frente, z0 + 0.125), V, 'frente')
     L.placa(0.26, 0.035, (-0.06, frente - 0.04, z0 + 0.20), 'vidro_escuro', 'frente', espessura=0.01)
     for zz in (0.07, 0.12):
         L.placa(0.28, 0.008, (-0.06, frente - 0.04, z0 + zz), 'terracota_escura', 'frente', espessura=0.006)
     L.placa(0.33, 0.015, (-0.06, frente, z0 + 0.265), 'metal_escuro', 'frente', espessura=0.03)
-    L.placa(0.07, 0.17, (0.17, frente, z0 + 0.17), 'vidro_escuro', 'frente')      # porta de pedestre
+    L.placa(0.07, 0.17, (0.17, frente, z0 + 0.085), 'vidro_escuro', 'frente')      # porta de pedestre
     # Janelas do andar de cima (frente e lado direito) e do térreo no lado
     L.janelas('frente', frente, z0 + 0.42, cx - w / 2 + 0.05, cx + w / 2 - 0.05, 5, 0.12, 0.08, 'vidro')
     L.janelas('direita', direita, z0 + 0.42, cy - d / 2 + 0.05, cy + d / 2 - 0.05, 3, 0.12, 0.08, 'vidro')

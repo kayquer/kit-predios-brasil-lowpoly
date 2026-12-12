@@ -1,4 +1,4 @@
-"""Escola técnica no estilo ETEC/Instituto Federal: prédio de dois andares de tijolo aparente com faixas azuis e
+"""Escola técnica pública (estadual ou federal): prédio de dois andares de tijolo aparente com faixas azuis e
 caixa d'água no terraço, oficina anexa com telhado shed envidraçado e bicicletário na frente."""
 import os
 import sys

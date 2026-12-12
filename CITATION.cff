@@ -3,9 +3,11 @@ message: "Atribuição é opcional (CC0). Se quiser citar ou dar crédito, use e
 type: dataset
 title: "Kit Prédios Brasil Low Poly: prédios 3D low poly de cidade brasileira"
 abstract: >-
-  Kit livre de 45 prédios 3D low poly (glTF/GLB) com cara de cidade brasileira: casas com telha de barro, muro e
-  portão, sobrados, casa de laje, prédios de pastilha, comércio com toldo, torres, galpões de fibrocimento, fábrica,
-  caixa d'água taça, escola, bombeiros, porto, contêineres, tanques e chaminés. Até 1.500 triângulos por modelo,
+  Kit livre de 60 prédios 3D low poly (glTF/GLB) com cara de cidade brasileira: casas com telha de barro, muro e
+  portão, sobrados, casa de laje, casa de taipa, sobrado colonial, vila operária, casa de madeira, palafita, prédios
+  de pastilha e sobre pilotis, comércio com toldo, cinema, posto de combustível, feira, torres, galpões de
+  fibrocimento, fábrica, caixa d'água taça, igreja matriz, prefeitura, mercado, estação ferroviária, rodoviária,
+  posto de saúde, escola, bombeiros, porto, contêineres, tanques e chaminés. Até 1.500 triângulos por modelo,
   cores chapadas, sem texturas. Cada modelo é gerado por um script Python no Blender. Nasceu do jogo educativo
   Guardião da Água e complementa o Kit Props Brasil, o Kit Fauna Ameaçada e o Kit Cidade Low Poly.
 authors:

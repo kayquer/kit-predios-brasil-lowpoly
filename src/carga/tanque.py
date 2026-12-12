@@ -21,7 +21,7 @@ def construir():
     L.cano((-0.33, 0, zb + 0.05), (-0.41, 0, zb + 0.05), 0.018, 'metal_escuro', lados=4)  # registro de descarga
     L.caixa((0.02, 0.07, 0.02), (-0.395, 0, zb + 0.07), 'vermelho')
     # Escadinha amarela encostada na frente do tanque
-    a0, a1 = (-0.245, 0.0), (-0.12, zc + r)
+    a0, a1 = (-0.245, 0.008), (-0.12, zc + r)
     for x in (0.06, 0.12):
         L.cano((x, a0[0], a0[1]), (x, a1[0], a1[1]), 0.008, 'amarelo', lados=3)
     for t in (0.25, 0.5, 0.75):
